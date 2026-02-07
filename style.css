@@ -1,0 +1,177 @@
+ body{
+    
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 2;
+    text-align:center;
+    background color: #eef2f5;
+    color: #333;
+
+    nav{
+         background color:black;
+         padding: 20px;px;
+         text-align:center;
+         box-shadow:opx 2px 8px rgba(0,0,0.2);
+    }
+    nav a:hover{color: #d19b9b;}
+
+    header{
+        background:linear-gradient(to right,#1477e9,#2b55df);
+        color:rgb(19, 1, 1);
+        text-align: center;
+        padding: 30px 10px;
+}
+ section{ 
+    max-width: 900px;
+    margin:30px auto;
+    background:rgb(255, 254, 254);
+    padding:25;
+    border-radius: 20px;
+    box-shadow:o 4px 10px rgba(158, 19, 19, 0.1);
+    text-align:center;
+ }
+ footer{
+    background:color#f9fbfc;
+    color:rgb(0, 0, 0);
+    text-align: center;
+    padding:15px 0;
+    position:fixed;
+    width:100%;
+    height: 100px;
+ }
+ {
+  margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    background: linear-gradient(to right, #eeecec, #ffffff);
+    padding: 5px;
+    text-align: center;
+}
+
+nav a {
+    color: rgb(2, 0, 0);
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    text-align: center;
+    margin: 25px 0;
+    font-size: 32px;
+}
+
+
+ .Product-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.Product-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+    padding: 12px;
+    text-align: center;
+}
+
+
+.Product-card img {
+   
+    width: 80%;
+    margin: auto;
+    display: block;
+   
+}
+
+
+.Product-card p {
+    color: green;
+    font-weight: bold;
+}
+
+
+.Product-card button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+
+ 
+{
+     margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+
+body {
+  background-color: #f4f4f4;
+  text-align: center;
+  color: #333;
+}
+
+
+h1 {
+  margin-top: 30px;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+
+p {
+  margin-top: 5px;
+  color: #666;
+}
+
+
+nav {
+  margin: 25px 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #007bff;
+}
+
+h2 {
+  margin-top: 40px;
+  font-size: 28px;
+}
+
+
+.services {
+  margin-top: 25px;
+}
+
+
+.service-item {
+  margin-bottom: 25px;
+}
+
+.service-item h3 {
+  font-size: 20px;
+}
+}
